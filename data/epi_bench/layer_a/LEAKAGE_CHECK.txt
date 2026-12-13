@@ -1,0 +1,51 @@
+result: PASS
+rows_checked: 4897
+source_ids_checked: 3891
+source_ids_in_more_than_one_split: 0
+semio2brain_articles_checked: 303
+semio2brain_articles_in_more_than_one_split: 0
+rows_by_split:
+  test: 499
+  dev: 400
+  train: 3998
+No source_id appears in more than one split.
+No Semio2Brain article appears in more than one split.
+
+semio2brain_rows_by_split_and_top_level_stratum:
+  test	5	CING+FL
+  test	121	FL
+  test	3	FL+PL
+  test	2	FP
+  test	17	Hypothalamus
+  test	12	INSULA
+  test	3	OL
+  test	1	OL+TL
+  test	10	PL
+  test	1	Perisylvian
+  test	117	TL
+  test	7	TPO Junction
+  dev	21	FL
+  dev	1	FT
+  dev	19	INSULA
+  dev	17	PL
+  dev	3	PO+TL
+  dev	136	TL
+  dev	3	TPO Junction
+  train	50	CING
+  train	1	CING+FL
+  train	9	Cerebellum
+  train	532	FL
+  train	21	FL+PL
+  train	46	FL+TL
+  train	4	FT+TO
+  train	5	FTP
+  train	17	Hypothalamus
+  train	25	INSULA
+  train	77	OL
+  train	12	OL+PL
+  train	5	OL+TL
+  train	74	PL
+  train	5	PO
+  train	1	Reported Localisation
+  train	1110	TL
+  train	4	TPO Junction

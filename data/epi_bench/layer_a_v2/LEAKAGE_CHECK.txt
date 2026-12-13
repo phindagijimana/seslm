@@ -1,0 +1,14 @@
+result: PASS
+rows_checked: 5502
+units_checked: 4088
+units_in_more_than_one_split: 0
+semio2brain_articles_checked: 303
+semio2brain_articles_in_more_than_one_split: 0
+swansea_letters: 200
+rows_by_split:
+  train: 4404
+  dev: 506
+  test: 592
+No source unit appears in more than one split.
+No Semio2Brain article appears in more than one split.
+Every Swansea row uses the letter split.

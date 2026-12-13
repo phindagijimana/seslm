@@ -1,0 +1,1 @@
+Not included. data/licenses/LOG.md has no row that allows training on SZFreqExtract. The data README does not name a license. Swansea frequency rows are included. Their test file is not a substitute for SZFreqExtract's published test.

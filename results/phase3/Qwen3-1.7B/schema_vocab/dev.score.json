@@ -1,0 +1,36 @@
+{
+  "semiology": {
+    "task": "semiology_localization",
+    "examples": 200,
+    "set_f1": 0.020292231186819644,
+    "lobe_macro_f1": 0.12577058687663178,
+    "lobes_scored": 11,
+    "unsupported_regions": 1808
+  },
+  "swansea": {
+    "task": "swansea",
+    "letters": 37,
+    "field_f1": 0.05015015015015015,
+    "by_field": {
+      "cause": 0.0,
+      "diagnosis": 0.08620689655172412,
+      "drug": 0.08333333333333333,
+      "frequency": 0.0,
+      "investigation": 0.0,
+      "seizure_type": 0.057692307692307696
+    },
+    "unsupported_fields": 107
+  },
+  "ontology_parent": {
+    "task": "ontology_parent",
+    "examples": 129,
+    "set_f1": 0.0,
+    "unsupported": 17
+  },
+  "ontology_synonym": {
+    "task": "ontology_synonym",
+    "examples": 71,
+    "set_f1": 0.022803487592219986,
+    "unsupported": 68
+  }
+}

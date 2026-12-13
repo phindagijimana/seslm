@@ -1,0 +1,31 @@
+# Qwen3 checkpoints. Apache 2.0. Download them into models/. See README.
+/models/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+*.pem
+
+# Hugging Face download caches and process locks
+**/.cache/
+*.lock
+
+# King's synthetic-letter clone. The checkout has a README and no letters.
+/data/synthetic_letters/repo/
+
+# Epi25 variant table is 259 MB, over GitHub's 100 MB file limit.
+# The public URL is in data/epi25/FIELD_NOTE.md. The gene table is small and is kept.
+/data/epi25/Epi25_variant_results.tsv.bgz
+
+# Mondo is 51 MB. GitHub warns above 50 MB. URL is in data/licenses/ontologies.md.
+/data/ontologies/mondo.obo
+
+# Phase 4 is still training. Adapter files are also above GitHub's warning size.
+# Phase 3 scores are committed. Phase 4 logs and adapters stay on the cluster.
+/results/phase4/

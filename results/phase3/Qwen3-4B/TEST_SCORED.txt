@@ -1,0 +1,2 @@
+prompt: schema_vocab
+predictions: /mnt/nfs/home/URMC-SH/pndagiji/Documents/LLM/results/phase3/Qwen3-4B/schema_vocab/test.jsonl

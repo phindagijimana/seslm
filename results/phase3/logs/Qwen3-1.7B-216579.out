@@ -1,0 +1,75 @@
+Qwen3-1.7B schema_vocab dev: 506 rows, 0 already written, 506 to generate
+  wrote 1/506 ontology_parent
+  wrote 25/506 ontology_parent
+  wrote 50/506 ontology_parent
+  wrote 75/506 ontology_parent
+  wrote 100/506 ontology_parent
+  wrote 125/506 ontology_parent
+  wrote 150/506 ontology_synonym
+  wrote 175/506 ontology_synonym
+  wrote 200/506 ontology_synonym
+  wrote 225/506 semiology_localization
+  wrote 250/506 semiology_localization
+  wrote 275/506 semiology_localization
+  wrote 300/506 semiology_localization
+  wrote 325/506 semiology_localization
+  wrote 350/506 semiology_localization
+  wrote 375/506 semiology_localization
+  wrote 400/506 semiology_localization
+  wrote 425/506 swansea_diagnosis
+  wrote 450/506 swansea_frequency
+  wrote 475/506 swansea_investigation
+  wrote 500/506 swansea_prescription
+  wrote 506/506 swansea_prescription
+split: dev
+mode: predictions
+semiology set F1: 0.0203 on 200 rows; lobe macro F1: 0.1258 over 11 lobes; unsupported regions: 1808
+swansea field F1: 0.0502 on 37 letters; unsupported field values: 107
+  cause: 0.0000
+  diagnosis: 0.0862
+  drug: 0.0833
+  frequency: 0.0000
+  investigation: 0.0000
+  seizure_type: 0.0577
+ontology_parent set F1: 0.0000 on 129 rows; unsupported: 17
+ontology_synonym set F1: 0.0228 on 71 rows; unsupported: 68
+Qwen3-1.7B schema_vocab test: 592 rows, 0 already written, 592 to generate
+  wrote 1/592 ontology_parent
+  wrote 25/592 ontology_parent
+  wrote 50/592 ontology_parent
+  wrote 75/592 ontology_parent
+  wrote 100/592 ontology_parent
+  wrote 125/592 ontology_parent
+  wrote 150/592 ontology_synonym
+  wrote 175/592 ontology_synonym
+  wrote 200/592 ontology_synonym
+  wrote 225/592 semiology_localization
+  wrote 250/592 semiology_localization
+  wrote 275/592 semiology_localization
+  wrote 300/592 semiology_localization
+  wrote 325/592 semiology_localization
+  wrote 350/592 semiology_localization
+  wrote 375/592 semiology_localization
+  wrote 400/592 semiology_localization
+  wrote 425/592 semiology_localization
+  wrote 450/592 semiology_localization
+  wrote 475/592 semiology_localization
+  wrote 500/592 swansea_diagnosis
+  wrote 525/592 swansea_diagnosis
+  wrote 550/592 swansea_frequency
+  wrote 575/592 swansea_prescription
+  wrote 592/592 swansea_prescription
+split: test
+mode: predictions
+semiology set F1: 0.0479 on 299 rows; lobe macro F1: 0.1461 over 11 lobes; unsupported regions: 2690
+swansea field F1: 0.0301 on 31 letters; unsupported field values: 105
+  cause: 0.0000
+  diagnosis: 0.0795
+  drug: 0.0000
+  frequency: 0.0000
+  investigation: 0.0000
+  seizure_type: 0.0303
+ontology_parent set F1: 0.0000 on 130 rows; unsupported: 14
+ontology_synonym set F1: 0.0032 on 70 rows; unsupported: 69
+This call scores the v2 test hash. The plan scores each test hash once.
+wrote /mnt/nfs/home/URMC-SH/pndagiji/Documents/LLM/results/phase3/TABLE.md

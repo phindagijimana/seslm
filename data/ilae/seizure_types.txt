@@ -1,0 +1,737 @@
+ILAE seizure types
+Retrieved: 2026-12-12
+Visible text extracted from the ILAE Diagnostic Manual (epilepsydiagnosis.org).
+Scripts, styles, and navigation chrome were removed. Images and videos were not saved.
+www.ilae.org classification pages returned HTTP 403 Cloudflare 'Attention Required' and were not bypassed.
+
+========================================================================
+Seizure Classification
+Source: https://www.epilepsydiagnosis.org/seizure/seizure-classification-groupoverview
+
+Seizure Classification
+A seizure is a transient occurrence of symptoms and/or signs due to abnormal excessive or synchronous neuronal activity in the brain. In EpilepsyDiagnosis.Org, the term 'features' will be used to describe both the symptoms and signs that occur during seizures. These features can be used to classify seizures. A seizure does not necessarily mean that a person has
+epilepsy
+, unless the criteria for diagnosis of epilepsy are met. As there are a number of conditions that can be associated with paroxysmal events that can mimic seizures/epilepsy, described in the section '
+epilepsy imitators
+' in EpilepsyDiagnosis.Org, these should be carefully excluded.
+Epileptic seizures fall broadly into the following types:
+Focal onset seizures
+Generalized onset seizures
+Unknown onset seizures
+
+========================================================================
+Generalized Onset Seizure
+Source: https://www.epilepsydiagnosis.org/seizure/generalized-seizure-groupoverview
+
+Seizure Classification
+›
+Generalized onset seizure
+›
+Overview
+Generalized Onset Seizure
+A generalized seizure is conceptualized as originating at some point within, and rapidly engaging, bilaterally distributed networks. Such bilateral networks can include cortical and subcortical structures, but do not necessarily include the entire cortex. Although individual seizure onsets can appear localized, the location and lateralization are not consistent from one seizure to another.
+Generalized onset seizures, are classified into the following types:
+Motor onset
+Tonic-clonic and variants
+Tonic
+Atonic
+Myoclonic
+Myoclonic-atonic
+Epileptic spasms
+Non motor onset
+Typical Absence
+Atypical Absence
+Myoclonic absence
+Absence with eyelid myoclonia
+
+========================================================================
+Tonic-clonic and variants
+Source: https://www.epilepsydiagnosis.org/seizure/tonic-clonic-variants-overview
+
+Seizure Classification
+›
+Generalized onset seizure
+›
+Motor Onset
+›
+Tonic-clonic and variants
+Clinical Overview
+Videos
+EEG
+Differential diagnoses
+Related Syndromes
+Tonic-clonic and variants
+Generalized
+tonic-clonic seizures
+are bilateral and symmetric generalized motor seizures, that occur in an individual with loss of consciousness. The tonic-clonic seizure consists of a tonic (bilateral increased tone, lasting seconds to minutes) and then a clonic (bilateral sustained rhythmic jerking) phase, typically in this order, however variations such as
+clonic-tonic-clonic
+and
+myoclonic-tonic-clonic
+can also occur.
+A
+clonic seizures
+is a seizure with bilateral, sustained rhythmic jerking and loss of consciousness. It is distinguished from repetitive serial myoclonic seizures by the rhythmicity of the jerking and that it occurs in the setting of loss of consciousness. Repetitive serial myoclonic seizures (for example in myoclonic status epilepticus) are associated with irregular jerking, often with partially retained awareness.
+CAUTION
+Although asymmetry, such as head and eye deviation, can occur in a generalized onset motor seizure, if consistent focal features are seen from seizure to seizure  →  consider a
+focal to bilateral tonic-clonic seizure
+or a
+focal bilateral motor seizure
+.
+
+========================================================================
+Tonic
+Source: https://www.epilepsydiagnosis.org/seizure/tonic-overview
+
+Seizure Classification
+›
+Generalized onset seizure
+›
+Motor Onset
+›
+Tonic
+Clinical Overview
+Videos
+EEG
+Differential diagnoses
+Related Syndromes
+Tonic
+A generalized
+tonic
+seizure involves bilaterally increased tone of the limbs typically lasting 3 seconds to minutes. They often occur out of sleep, can occur in a series through the night, and can vary in the intensity of tonic stiffening. Mild tonic seizures may show little limb stiffening and may only manifest as eye opening/widening. The individual is unaware during these events. At the beginning of a tonic seizure with more intense stiffening, the individual may make an expiratory sound or grunt. Stronger, more prolonged tonic seizures may include vibratory movement which may be confused with clonic jerking. Tonic seizures often occur in individuals with intellectual impairment.
+CAUTION
+Although asymmetry, such as head and eye deviation, can occur in a generalized tonic seizure, if consistent focal features are seen from seizure to seizure  →  consider a
+focal to bilateral tonic-clonic seizure
+or a
+focal bilateral motor seizure
+.
+NOTE
+Tonic seizures are one type of seizure that can result in a "drop attack", other causes of drop attacks include myoclonic (especially in younger children), atonic and myoclonic-atonic seizures.
+
+========================================================================
+Atonic
+Source: https://www.epilepsydiagnosis.org/seizure/atonic-overview
+
+Seizure Classification
+›
+Generalized onset seizure
+›
+Motor Onset
+›
+Atonic
+Clinical Overview
+Videos
+EEG
+Differential diagnoses
+Related Syndromes
+Atonic
+An
+atonic
+seizure involves sudden loss or diminution of muscle tone without apparent preceding myoclonic or tonic features. Atonic seizures are brief (<2 seconds) and may involve the head, trunk or limbs. Atonic seizures often occur in individuals with intellectual impairment.
+NOTE
+Atonic seizures are one type of seizure that can result in a "drop attack", other causes of drop attacks include myoclonic (especially in younger children), tonic and myoclonic-atonic seizures.
+
+========================================================================
+Myoclonic
+Source: https://www.epilepsydiagnosis.org/seizure/myoclonic-overview
+
+Seizure Classification
+›
+Generalized onset seizure
+›
+Motor Onset
+›
+Myoclonic
+Clinical Overview
+Videos
+EEG
+Differential diagnoses
+Related Syndromes
+Myoclonic
+A
+myoclonic
+seizure is a single or series of jerks (brief muscle contractions). Each jerk is typically milliseconds in duration. Myoclonic status epilepticus is characterized by ongoing (> 30 minutes) irregular jerking, often with partially retained awareness. These two features distinguish a myoclonic status epilepticus from a
+generalized clonic seizure
+, where consciousness is lost and the jerking is sustained and rhythmic.
+NOTE
+Myoclonic seizures are one type of seizure that can result in a "drop attack", other causes of drop attacks include tonic, atonic and myoclonic-atonic seizures.
+
+========================================================================
+Myoclonic-atonic
+Source: https://www.epilepsydiagnosis.org/seizure/myoclonic-atonic-overview
+
+Seizure Classification
+›
+Generalized onset seizure
+›
+Motor Onset
+›
+Myoclonic-atonic
+Clinical Overview
+Videos
+EEG
+Differential diagnoses
+Related Syndromes
+Myoclonic-atonic
+A
+myoclonic-atonic
+seizure is a myoclonic seizure followed by an atonic seizure. Sometimes a series of myoclonic jerks occurs prior to the atonia. The head and limbs are affected, typically resulting in rapid fall. The myoclonic jerk may be subtle.
+NOTE
+Myoclonic-atonic seizures are one type of seizure that can result in a "drop attack", other causes of drop attacks include myoclonic (especially in younger children), tonic and atonic seizures.
+
+========================================================================
+Epileptic spasms
+Source: https://www.epilepsydiagnosis.org/seizure/epileptic-spasms-overview
+
+Seizure Classification
+›
+Generalized onset seizure
+›
+Motor Onset
+›
+Epileptic spasms
+Clinical Overview
+Videos
+EEG
+Differential diagnoses
+Related Syndromes
+Epileptic spasms
+An
+epileptic spasm
+is a sudden flexion, extension or mixed flexion-extension of proximal and truncal muscles, lasting 1-2 seconds i.e. longer than a myoclonic jerk (which lasts milliseconds) but not as long as a tonic seizure (which lasts 3 seconds to minutes). Spasms typically occur in a series, usually on wakening. Subtle forms may occur with only chin movement, grimacing, or head nodding. Spasms may be bilaterally symmetric, asymmetric, or unilateral, depending on whether they are generalised onset or focal onset.
+CAUTION
+Epileptic spasms usually occur in a series (several in a cluster)  →  if singular, consider other seizure types.
+CAUTION
+epileptic spasms may occur as a
+generalized onset
+,
+focal onset
+or
+unknown onset
+seizure. They may also occur as a later feature in a seizure, rather than at onset. Shorter time to diagnosis and control of epileptic spasms is associated with better developmental outcomes in young children. Focal onset epileptic spasms have particular importance, as identification of a structural cause can allow consideration of curative epilepsy surgery. Clues to a focal origin of epileptic spasms include asymmetry of the motor features (especially in initial spasms in the cluster), lateral head/eye version, focal emphasis to the interictal or ictal EEG and presence of focal
+structural brain abnormality
+.
+
+========================================================================
+Typical Absence
+Source: https://www.epilepsydiagnosis.org/seizure/absence-typical-overview
+
+Seizure Classification
+›
+Generalized onset seizure
+›
+Non-Motor Onset
+›
+Typical Absence
+Clinical Overview
+Videos
+EEG
+Differential diagnoses
+Related Syndromes
+Typical Absence
+A
+typical absence
+seizure is a generalized seizure with abrupt onset and offset of altered awareness which can vary in severity (see specific syndromes). Memory for events during the seizures is usually impaired although there may be some retained awareness particularly for adolescents. Clonic movements of eyelids, head, eyebrows, chin, perioral or other facial parts may occur, most typically at 3Hz. Myoclonus of limbs can rarely occur. Oral and manual automatisms are common and there may be perseveration of behaviors occurring prior to seizure onset. Absence seizures were previously known as 'petit mal' seizures. Absence status epilepticus can occur.
+CAUTION
+Individual absence seizure longer than 45 seconds or with a post-ictal phase  →  consider
+focal seizure
+.
+CAUTION
+Onset of absence seizures < 4 years  →  consider
+glucose transporter 1 deficiency syndrome
+.
+
+========================================================================
+Atypical Absence
+Source: https://www.epilepsydiagnosis.org/seizure/absence-atypical-overview
+
+Seizure Classification
+›
+Generalized onset seizure
+›
+Non-Motor Onset
+›
+Atypical Absence
+Clinical Overview
+Videos
+EEG
+Differential diagnoses
+Related Syndromes
+Atypical Absence
+An
+atypical
+absence seizure has less abrupt onset and offset of loss of awareness than typical absence seizures. They are often associated with other features such as loss of muscle tone of the head, trunk or limbs (often a gradual slump) and subtle myoclonic jerks. Atypical absence seizures often occur in individuals with intellectual impairment.The loss of awareness may be minimal with the patient continuing an activity, but more slowly or with mistakes.
+CAUTION
+These seizures can be difficult to recognize in a patient with ongoing generalized slow (<2.5Hz) spike-wave on EEG, careful correlation between EEG and clinical state is recommended.
+
+========================================================================
+Myoclonic Absence
+Source: https://www.epilepsydiagnosis.org/seizure/awsf-myoclonic-absence-overview
+
+Seizure Classification
+›
+Generalized onset seizure
+›
+Non-Motor Onset
+›
+Myoclonic Absence
+Clinical Overview
+Videos
+EEG
+Differential diagnoses
+Related Syndromes
+Myoclonic Absence
+Rhythmic myoclonic jerks of the shoulders and arms with tonic abduction that results in progressive lifting of the arms during the seizure. The myoclonic jerks are typically bilateral but may be unilateral or asymmetric. Perioral myoclonias and rhythmic jerks of the head and legs may occur. Seizures last 10-60 seconds and typically occur daily. Level of awareness varies from complete loss of awareness to retained awareness.
+
+========================================================================
+Absence with Eyelid Myoclonia
+Source: https://www.epilepsydiagnosis.org/seizure/awsf-eyelid-myoclonia-overview
+
+Seizure Classification
+›
+Generalized onset seizure
+›
+Non-Motor Onset
+›
+Absence with Eyelid Myoclonia
+Clinical Overview
+Videos
+EEG
+Differential diagnoses
+Related Syndromes
+Absence with Eyelid Myoclonia
+Eyelid myoclonia is brief, usually rhythmic, fast (4-6Hz) myoclonic jerks of the eyelids. They are typically seen following eye closure. They can be accompanied by up-rolling of the eyes or head extension. They can be accompanied by altered awareness (absence), but they can also occur without appreciable altered awareness. When this seizure type occurs, it is usually seen frequently (multiple times per day or even per hour).
+CAUTION
+If myoclonic seizure with abduction of the upper limbs  →
+myoclonic absence seizure
+
+========================================================================
+Focal Onset Seizure
+Source: https://www.epilepsydiagnosis.org/seizure/focal-seizure-overview
+
+Seizure Classification
+›
+Focal Onset Seizure
+›
+Overview
+Focal Onset Seizure
+Focal seizures are conceptualized as originating within networks limited to one hemisphere. They may be discretely localized or more widely distributed. Focal seizures may originate in subcortical structures. For each seizure type, ictal onset is consistent from one seizure to another, with preferential propagation patterns that can involve the ipsilateral and/or contralateral hemisphere. The semiology (symptoms/signs) that occur during a seizure can allow identification of the discrete area of the brain, or the lobe or hemisphere that is involved in seizure onset and propagation.
+Focal seizure classification should only occur if the seizure is a focal epileptic seizure and
+epilepsy imitators
+have been excluded. Focal seizure classification is undertaken at two levels. The seizure is first classified according to level of awareness, as this is of critical importance for safety and independence in day to day life. If awareness is impaired at any point in the seizure, the seizure is a
+focal impaired awareness seizure
+. Because the first symptom/sign of the seizure is the most useful feature for identification of the regional brain network in which the seizure arises, focal onset seizures are also classified by their initial onset feature, even if this is not the most prominent feature overall in the seizure.
+The following seizure types are therefore recognized for classifying focal seizures:
+Aware
+or
+Impaired Awareness
+And
+Motor onset
+Non motor onset
+Focal sensory seizure
+Focal cognitive seizure
+Focal emotional seizure
+Focal autonomic seizure
+Focal behavioural arrest seizure
+Focal seizures can spread widely in the brain to engage bilateral networks, including cortical and subcortical structures, resulting in a tonic-clonic seizure with loss of consciousness. This seizure type is known as a
+focal to bilateral tonic-clonic seizure
+.
+In addition to the initial onset feature of a seizure, further symptoms/signs may occur during the seizure, these also reflect the regional networks involved in the seizure origin or propagation. Once the seizure has been classified by level of awareness and onset feature, these additional relevant features are noted as
+descriptors
+of the seizure.
+NOTE
+Information from video of seizures, and from tests such as EEG, MRI, laboratory or genetic tests, can be used to support optimized classification of seizures.
+Suggested Steps for Classifying Focal Seizures
+Decide whether the seizure onset is focal, considering all available relevant supporting information (seizure videos, results of EEG, MRI and other tests) using an 80% confidence level. If this confidence level is not achieved, the seizure should be considered of unknown onset, or as unclassified if available supporting information is incomplete.
+Decide whether there is awareness or impaired awareness (the seizure is a focal aware or focal impaired awareness seizure). Awareness requires the person to be fully aware of themself and their environment throughout the seizure, even if immobile. If awareness is impaired at any point in the seizure, the seizure is a focal impaired awareness seizure. If degree of awareness is not ascertained, the seizure is a focal unknown awareness seizure.
+The seizure is further classified by the first onset feature, which may be a subjective symptom or an objective sign. This may be a motor or non-motor feature (see above).
+Additional features occurring in the seizure that are of relevance to understanding the regional network in the brain involved in seizure onset or propagation are then added as
+descriptors
+.
+
+========================================================================
+Aware
+Source: https://www.epilepsydiagnosis.org/seizure/aware-overview
+
+Seizure Classification
+›
+Focal Onset Seizure
+›
+By Onset Feature
+›
+Awareness
+›
+Aware
+Clinical Overview
+Videos
+Aware
+Awareness during a seizure is defined as the patient being fully aware of themself and their environment throughout the seizure, even if immobile. If awareness is preserved, the seizure is a focal aware seizure. Previously this seizure type was known as a 'simple partial seizure'. The seizure may also be classified using other motor or non-motor onset features, for example it might be a focal aware
+sensory
+seizure, or a focal aware
+motor
+seizure.
+
+========================================================================
+Impaired awareness
+Source: https://www.epilepsydiagnosis.org/seizure/focal-impaired-awareness-overview
+
+Seizure Classification
+›
+Focal Onset Seizure
+›
+By Onset Feature
+›
+Awareness
+›
+Impaired awareness
+Clinical Overview
+Videos
+Impaired awareness
+Awareness during a seizure is defined as the patient being fully aware of themself and their environment throughout the seizure, even if immobile. If awareness is impaired at any point during the seizure, the seizure is a focal impaired awareness seizure. The degree of loss of awareness may vary. The terms 'complex partial seizure' and 'focal dyscognitive seizure' were previously used to denote a focal impaired awareness seizure.
+
+========================================================================
+Motor Onset
+Source: https://www.epilepsydiagnosis.org/seizure/motor-overview
+
+Seizure Classification
+›
+Focal Onset Seizure
+›
+By Onset Feature
+›
+Motor Onset
+Clinical Overview
+Videos
+Motor Onset
+A
+motor onset seizure
+involves motor activity (movement) and may be due to either an increase or decrease in contraction in a muscle or group of muscles. Depending on the muscle groups involved and the way they are affected, the movement features of a motor onset seizure may be simple or more complex.
+NOTE
+If the focal seizure is not characterized by this feature at the very outset of the seizure, it is not used to classify the seizure, it is instead used as a seizure descriptor, after the seizure is classified according to its onset feature.
+Motor Onset Seizure Types
+Focal clonic seizure
+- the movement involves sustained rhythmic jerking, this may involve a distal limb, one limb or one side of the body. The jerking may spread to involve parts of the body according to their representation on the motor cortex (according to the homunculus), this is known as a
+Jacksonian march
+.
+A
+focal hemiclonic seizure
+, where the sustained rhythmic jerking rapidly involves one side of the body at seizure onset, is an important seizure type to recognize as it is a seizure type seen in certain epilepsy syndromes, such as
+Dravet syndrome
+and
+self-limited (familial) neonatal epilepsy
+.
+Focal tonic seizure
+- increased muscle tone, usually lasting for seconds to minutes.
+Focal motor seizure with dystonia
+- a sustained contraction of both agonist and antagonist muscles producing athetoid or twisting movements, which produces abnormal postures.
+Focal myoclonic seizure
+- a single or short cluster of brief muscle contractions (jerks), each jerk is typically milliseconds in duration.
+Focal atonic seizure
+- sudden loss or diminution of muscle tone without apparent preceding myoclonic or tonic activity, typically lasting >500 milliseconds to 2 seconds. It may involve the head, trunk, jaw or limb musculature.
+Focal motor seizure with paresis/paralysis
+- the seizure onset is characterized by weakness or complete paralysis of a muscle or group of muscles.
+Focal epileptic spasms
+- sudden flexion, extension or mixed flexion-extension of proximal and truncal muscles, lasting 1-2 seconds, typically occurs in a series.
+Focal hyperkinetic seizure
+- this seizure type involves movements of proximal limb or axial muscles, producing irregular large amplitude movements, such as pedaling, pelvic thrusting, jumping, thrashing and/or rocking movements. This seizure type is seen in
+Sleep-related hypermotor (hyperkinetic) epilepsy
+Focal automatism seizure
+- an
+automatism
+is a coordinated, repetitive motor activity, often resembling a voluntary movement, but undertaken without volition. They often occur in seizures with impaired awareness, but can occur in aware states. Focal automatism seizures can be further described using the following descriptors:
+Orofacial: lip smacking, lip pursing, chewing, swallowing, clicking, eye-blinking.
+Manual: unilateral or bilateral, fumbling, tapping, manipulating or exploratory movements with the hands.
+Pedal: bilateral or unilateral movements of the feet/legs, these may include pacing, walking or running. The movement is more reminiscent of normal movements in amplitude, and is less frenetic or rapid in comparison to the movements seen in focal hyperkinetic seizures involving the legs.
+Perseverative: the movement consists of an inappropriate continuation of pre-seizure movement.
+Vocal: single or repetitive sounds such as shrieks or grunts.
+Verbal: single or repetitive words, phrases or brief sentences.
+Sexual: sexual behaviours.
+Other: automatisms can include head nodding, undressing and a range of other automatic movements.
+Focal motor seizure with dysarthria / anarthria
+- the onset of the seizure is characterized by difficulty with articulation of speech, due to impaired coordination of muscles involved in speech sound production. Receptive and expressive language functions are intact, however speech is poorly articulated and is less intelligible.
+Focal motor seizure with negative myoclonus
+- a sudden interruption in normal tonic muscle activity lasting 500 milliseconds or less, without evidence of preceding myoclonus. This is seen in the epilepsy syndrome
+developmental and/or epileptic encephalopathy with spike-wave activation in sleep
+, where an upper limb or the head is affected by localized brief interruption in normal muscle tone. The interruption in muscle tone is briefer than seen in a focal atonic seizure. The patient may correct for the loss of tone with overshoot past the primary position.
+Focal motor seizure with version
+- onset of sustained, forced conjugate ocular, cephalic, and/or truncal rotation or lateral deviation from the midline. The laterality is important to specify as this assists in
+hemispheric lateralization
+, for example the seizure might be a focal motor seizure with ocular and cephalic version to the right.
+Focal bilateral motor seizure
+- the seizure commences in one hemisphere but involves bilateral muscle groups rapidly at seizure onset. Certain
+frontal lobe seizure
+sub-types have bilateral motor features at onset, often with asymmetric posturing. Typically, there is extension of the upper limb (at the elbow) contralateral to the hemisphere of seizure onset (often with a clenched fist and flexion at the wrist) and flexion of the ipsilateral upper limb at the elbow. This type of seizure is also described as a 'fencer's posture' or a 'figure of 4'. Awareness can be preserved during the bilateral movement, resulting in misdiagnosis of the seizure as a
+non-epileptic seizure
+. These seizures can progress to a
+focal to bilateral tonic-clonic seizure
+.
+Epilepsia partialis continua
+Epilepsia partialis continua refers to recurrent focal motor seizures (typically affecting hand and face, although other body parts may be affected), that occur every few seconds or minutes for extended periods (days or years). The focal motor features may exhibit a Jacksonian march. A Todd's paresis may be seen in the affected body part.
+
+========================================================================
+Sensory
+Source: https://www.epilepsydiagnosis.org/seizure/sensory-overview
+
+Seizure Classification
+›
+Focal Onset Seizure
+›
+By Onset Feature
+›
+Non-Motor Onset
+›
+Sensory
+Clinical Overview
+Videos
+Sensory
+A
+focal sensory seizure
+involves a sensation being experienced at seizure onset, without objective clinical signs of a seizure evident to the observer. Focal sensory seizures can be further described using the following descriptors:
+Focal somatosensory seizure
+- characterized by sensory phenomena including tingling, numbness, electric-shock like sensation, pain, sense of movement, or desire to move. These seizures involve the sensorimotor cortex.
+Focal sensory visual seizure
+- characterized by elementary visual hallucinations such as flashing or flickering lights/colours, or other shapes, simple patterns, scotomata, or amaurosis. More complex visual hallucinations such as seeing formed images are considered a
+focal cognitive seizure
+. Focal sensory visual seizures arise in the occipital lobe.
+Focal sensory auditory seizure
+- characterized by elementary auditory phenomena including buzzing, ringing, drumming or single tones. More complex auditory hallucinations such as voices are considered a
+focal cognitive seizure
+. Focal sensory auditory seizures involve auditory cortex in the lateral superior temporal lobe.
+Focal sensory olfactory seizure
+- characterized by olfactory phenomena - usually an odor, which is often unpleasant. These seizures involve the mesial temporal or orbitofrontal regions.
+Focal sensory gustatory seizure
+- characterized by taste phenomena including acidic, bitter, salty, sweet, or metallic tastes. These seizures involve the parietal operculum and the insula.
+Focal sensory vestibular seizure
+- characterized by symptoms of dizziness, spinning, vertigo or sense of rotation. These seizures involve the parietal cortex, temporo-parieto-occipital junction or parieto-temporal cortex.
+Focal sensory seizure with hot-cold sensations
+- characterized by sensations of feeling hot and then cold.
+Focal sensory seizure with cephalic sensation
+- characterized by a sensation in the head such as light-headedness or headache.
+NOTE
+If the focal seizure is not characterized by this feature at the very outset of the seizure, it is not used to classify the seizure, it is instead used as a seizure descriptor, after the seizure is classified according to its onset feature.
+NOTE
+Focal sensory seizures are one type of epileptic 'aura'. An 'aura' is an subjective experience (which may be sensory, emotional, autonomic or cognitive) felt by the individual having a seizure. The 'aura' reflects the initial seizure discharge in the brain. It may be an isolated phenomenon or progress to a focal motor seizure, to a focal impaired awareness seizure or to a focal to bilateral tonic-clonic seizure. An aura is also known as a "warning".
+
+========================================================================
+Cognitive
+Source: https://www.epilepsydiagnosis.org/seizure/cognitive-overview
+
+Seizure Classification
+›
+Focal Onset Seizure
+›
+By Onset Feature
+›
+Non-Motor Onset
+›
+Cognitive
+Clinical Overview
+Videos
+Cognitive
+A focal cognitive seizure involves an alteration in a cognitive function (which can be a deficit or a positive phenomenon such as forced thought), which occurs at seizure onset. To be classified as a focal cognitive seizure, the change in cognitive function should be specific and out of proportion to other relatively unimpaired aspects of cognition, because all cognition is impaired in a focal impaired awareness seizure. To characterize focal cognitive seizures, specific testing may be required early during the seizure. Focal cognitive seizures can be further described using the following descriptors:
+Focal cognitive seizure with expressive dysphasia / aphasia
+- the onset of inability to speak, in a patient who reports being aware of what they wished to say but being unable to express this. This seizure type is to be distinguished from a
+focal motor seizure with dysarthria/anarthria
+in which the patient speaks but speech is poorly articulated (a speech motor disorder).
+Focal cognitive seizure with anomia
+- there is a specific difficulty naming everyday objects.
+Focal cognitive seizure with receptive dysphasia / aphasia
+- the onset of inability to understand language in the absence of general confusion. This seizure type is seen in seizures involving the dominant hemisphere
+parieto-temporal lobe region
+.
+Focal cognitive seizure with auditory agnosia
+- characterized by the inability to recognize or differentiate between sounds/words or relate them to their meaning. For example a person may hear a ringing sound, but may not connect this with the concept that the sound is from a telephone ringing.
+Focal cognitive seizure with conduction dysphasia / aphasia
+- the onset of inability to repeat speech that is heard, due to failure to encode phonological information, in the setting of intact auditory comprehension (full understanding of what is heard), and fluent speech production (subject to paraphrasic errors).
+Focal cognitive seizure with dyslexia/alexia
+- the seizure onset is associated with inability to read, due to impairment in understanding written words. This seizure type is seen in seizures involving the dominant hemisphere
+parieto-temporal lobe region
+.
+Focal cognitive seizure with memory impairment
+- the onset of inability to retain memory for events occurring during the seizure, while other cognitive functions and awareness are preserved in the seizure.
+Focal cognitive seizure with deja vu / jamais vu
+- characterized by memory phenomena such as feelings of familiarity (deja vu) and unfamiliarity (jamais vu).
+Focal cognitive seizure with hallucination
+- characterized by the creation of composite perceptions without the presence of external sensory stimuli, these may be visual (e.g. formed images), auditory (e.g. hearing voices) or involve other sensory modalities, without change in awareness. The sensory phenomena may be accompanied by associated emotion or interpretation e.g. a formed visual image may be accompanied by fear, or may be experienced as persecutory or with paranoia (i.e. with unjustified suspicion / mistrust).
+Focal cognitive seizure with illusion
+characterized by an alteration of actual perception involving visual, auditory, somatosensory, olfactory, and/or gustatory phenomena, often without obvious change in awareness.
+Focal cognitive seizure with dissociation
+- characterized by an experience of being disconnected from, though aware of, self or environment.
+Focal cognitive seizure with forced thinking
+characterized by the presence of intrusive thoughts, ideas or crowding of thoughts occurring at seizure onset. This is a rare seizure type, seen in mesial parietal, posterior parahippocampal and
+frontal lobe seizures
+.
+Focal cognitive seizure with dyscalculia/acalculia
+- characterized by difficulty completing or understanding mathematical calculation. This seizure type is seen in seizures involving the dominant hemisphere
+parieto-temporal lobe region
+.
+Focal cognitive seizure with dysgraphia/agraphia
+- characterized by difficulty in writing. This seizure type is seen in seizures involving the dominant hemisphere
+parieto-temporal lobe region
+.
+Focal cognitive seizure with left-right confusion
+- characterized by inability to distinguish right from left, at the onset of the seizure. This seizure type is seen in seizures involving the dominant hemisphere
+parieto-temporal lobe region
+.
+Focal cognitive seizure with neglect
+- characterized by unilateral failure to report or respond/orient to stimuli presented contralaterally.
+NOTE
+If the focal seizure is not characterized by this feature at the very outset of the seizure, it is not used to classify the seizure, it is instead used as a seizure descriptor, after the seizure is classified according to its onset feature.
+NOTE
+Focal cognitive seizures are one type of epileptic 'aura'. An 'aura' is an subjective experience (which may be sensory, emotional, autonomic or cognitive) felt by the individual having a seizure. The 'aura' reflects the initial seizure discharge in the brain. It may be an isolated phenomenon or progress to a focal motor seizure, to a focal impaired awareness seizure or to a focal to bilateral tonic-clonic seizure. An aura is also known as a "warning".
+
+========================================================================
+Autonomic
+Source: https://www.epilepsydiagnosis.org/seizure/autonomic-overview
+
+Seizure Classification
+›
+Focal Onset Seizure
+›
+By Onset Feature
+›
+Non-Motor Onset
+›
+Autonomic
+Clinical Overview
+Videos
+Autonomic
+Focal autonomic seizures
+are characterized by alterations in systems controlled by the autonomic nervous system at seizure onset. These may occur with or without objective clinical signs of a seizure evident to the observer. Focal autonomic seizures can be further described using the following descriptors:
+Focal autonomic seizure with palpitations / tachycardia / bradycardia / asystole
+Focal autonomic seizure with epigastric sensation
+(upper abdominal discomfort, emptiness, tightness, churning, hunger - the feeling may rise up to the chest or throat)
+or with nausea / vomiting (or other gastrointestinal phenomena)
+- seizures with these features typically arise in the mesial temporal lobe.
+Focal autonomic seizure with pallor / flushing
+Focal autonomic seizure with hypoventilation / hyperventilation / altered respiration
+Focal autonomic seizure with piloerection
+Focal autonomic seizure with erection
+Focal autonomic seizure with urge to urinate / defecate
+Focal autonomic seizure with lacrimation
+Focal autonomic seizure with pupillary dilation / constriction
+CAUTION
+Ictal asystole of sufficient duration (> 5 seconds) to cause reduced brain perfusion may result in loss of body tone, stiffening and/or tonic-clonic movements.
+NOTE
+If the focal seizure is not characterized by this feature at the very outset of the seizure, it is not used to classify the seizure, it is instead used as a seizure descriptor, after the seizure is classified according to its onset feature.
+NOTE
+Focal autonomic seizures with predominantly subjectively experienced phenomena are one type of epileptic 'aura'. An 'aura' is an subjective experience (which may be sensory, emotional, autonomic or cognitive) felt by the individual having a seizure. The 'aura' reflects the initial seizure discharge in the brain. It may be an isolated phenomenon or progress to a focal motor seizure, to a focal impaired awareness seizure or to a focal to bilateral tonic-clonic seizure. An aura is also known as a "warning".
+
+========================================================================
+Emotional
+Source: https://www.epilepsydiagnosis.org/seizure/emotional-overview
+
+Seizure Classification
+›
+Focal Onset Seizure
+›
+By Onset Feature
+›
+Non-Motor Onset
+›
+Emotional
+Clinical Overview
+Videos
+Emotional
+Focal emotional seizures
+are characterized by alterations in mood or emotion, or the appearance of altered emotion without the subjective emotion, at seizure onset. These emotional seizures may occur with or without objective clinical signs of a seizure evident to the observer. Focal emotional seizures can be further described using the following descriptors:
+Focal emotional seizure with fear/anxiety/panic
+- characterized by the presence of fear, worry, anxiety or panic as an expressed or observed emotion, at the outset of the seizure. Because of the unpleasant nature of these seizures, patients may also have anticipatory anxiety about having seizures. These seizures arise in
+mesial temporal networks
+, especially the amygdala. They can be distinguished from
+panic attacks
+, by the presence of
+impaired awareness
+,
+automatisms
+and other features of an epileptic seizure appearing in a stereotyped manner. They are also distinguished from a
+focal autonomic seizure with epigastric sensation
+, where the onset seizure feature is an autonomic epigastric sensation, and fear may be present as a secondary feature.
+Focal emotional seizure with laughing (gelastic)
+- bursts of laughter or giggling, usually without appropriate related emotion of happiness, and described as 'mirthless'. This seizure type is characteristic of seizures arising in the hypothalamus (see
+hypothalamic hamartoma
+), but can occur in seizures arising in the
+frontal
+or
+temporal
+lobes.
+Focal emotional seizure with crying (dacrystic)
+- characterized by the presence of stereotyped crying, this may be accompanied by lacrimation, sad facial expression and sobbing. The subjective emotion of sadness may or may not be present. These seizures often accompany focal emotional seizures with laughing in the setting of a
+hypothalamic hamartoma
+. They can also occur in seizures arising in frontal or temporal lobes. Crying is a rare feature of an epileptic seizure, and is more commonly a feature of a
+non-epileptic seizure
+.
+Focal emotional seizure with pleasure
+- characterized by the presence of a positive emotional experience with pleasure, bliss, joy, enhanced personal well-being, heightened self-awareness or ecstasy. This is a rare seizure type, seen in seizures arising in the anterior insular cortex.
+Focal emotional seizure with anger
+- characterized by the presence of anger, which may be accompanied by aggressive behaviour. This is a rare seizure type, anger and aggression, if present, are mostly seen in the post-ictal period. This seizure type localizes to
+prefrontal
+or
+mesial temporal
+regions of the brain. Focal emotional seizures with anger are distinguished from
+tantrums and rage reactions
+by the absence of organized, purposeful goal-directed aggressive behaviour, by their stereotyped evolution during each event, and by the presence of other epileptic seizure features as the seizure evolves.
+NOTE
+If the focal seizure is not characterized by this feature at the very outset of the seizure, it is not used to classify the seizure, it is instead used as a seizure descriptor, after the seizure is classified according to its onset feature.
+NOTE
+Focal emotional seizures are one type of epileptic 'aura'. An 'aura' is an subjective experience (which may be sensory, emotional, autonomic or cognitive) felt by the individual having a seizure. The 'aura' reflects the initial seizure discharge in the brain. It may be an isolated phenomenon or progress to a focal motor seizure, to a focal impaired awareness seizure or to a focal to bilateral tonic-clonic seizure. An aura is also known as a "warning".
+
+========================================================================
+Behaviour Arrest
+Source: https://www.epilepsydiagnosis.org/seizure/behaviour-arrest-overview
+
+Seizure Classification
+›
+Focal Onset Seizure
+›
+By Onset Feature
+›
+Non-Motor Onset
+›
+Behaviour Arrest
+Clinical Overview
+Videos
+Behaviour Arrest
+A
+focal behaviour arrest seizure
+is characterized by a decrease in amplitude and/or rate or arrest of ongoing motor activity during the seizure. Because brief behaviour arrest is common and difficult to identify at the start of many seizures, the arrest must be persistent and dominant through the entire seizure.
+NOTE
+If the patient is able to identify that fear is the primary onset feature of the seizure, and results in immobility, the seizure is a focal emotional seizure with fear, and the immobility is then considered a descriptive feature, due to the fear.
+NOTE
+If the focal seizure is not characterized by this feature at the very outset of the seizure, it is not used to classify the seizure, it is instead used as a seizure descriptor, after the seizure is classified according to its onset feature.
+
+========================================================================
+Focal to Bilateral Tonic-Clonic
+Source: https://www.epilepsydiagnosis.org/seizure/focal-bilateral-tonic-clonic-overview
+
+Seizure Classification
+›
+Focal Onset Seizure
+›
+Focal to Bilateral Tonic-Clonic
+Clinical Overview
+Videos
+Focal to Bilateral Tonic-Clonic
+A focal seizure may spread to involve wider brain networks, resulting in a
+focal to bilateral tonic-clonic seizure
+. This was previously known as a 'secondary generalized seizure'. Consciousness is impaired. Motor components in such a situation include tonic and clonic features. This type of seizure may follow after other focal seizures types, such as
+focal motor seizures
+,
+focal cognitive seizures
+,
+focal sensory seizures
+or
+focal impaired awareness seizures
+. Alternatively, the spread in brain networks may be so rapid that no preceding focal seizure type is identified. The focal to bilateral tonic-clonic seizure may be differentiated from the
+generalised tonic-clonic seizure
+on the basis of other evidence that supports a focal epilepsy/etiology, or there may be asymmetry seen in the focal to bilateral tonic-clonic seizure (such as head/eye version to one side, asymmetric amplitude to the motor features), and this asymmetry is seen consistently from seizure to seizure.
+
+========================================================================
+Unknown Onset Seizure
+Source: https://www.epilepsydiagnosis.org/seizure/unknown-onset-groupoverview
+
+Seizure Classification
+›
+Unknown Onset Seizure
+For everyday purposes seizures are broadly categorized as either generalized or focal in onset, these terms can be used where appropriate, but there are seizures that cannot be categorized in this manner and are classified as having unknown onset. Seizures with unknown onset can be further classified as motor (for example epileptic spasm, tonic-clonic), or non-motor (for example, behavior arrest) in type.
+Unclassified Seizure Onset
+A seizure may be unclassified due to inadequate information to allow it to be placed in the focal, generalized or unknown onset categories. This may occur if it was not witnessed at onset, and if results of investigations (such as EEG and imaging) are not yet available.

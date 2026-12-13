@@ -1,0 +1,12 @@
+split: dev
+mode: predictions
+semiology set F1: 0.0100 on 200 rows; lobe macro F1: 0.0653 over 11 lobes; unsupported regions: 186
+swansea field F1: 0.1339 on 37 letters; unsupported field values: 138
+  cause: 0.0000
+  diagnosis: 0.3563
+  drug: 0.0000
+  frequency: 0.0000
+  investigation: 0.0526
+  seizure_type: 0.1949
+ontology_parent set F1: 0.0233 on 129 rows; unsupported: 132
+ontology_synonym set F1: 0.0516 on 71 rows; unsupported: 98

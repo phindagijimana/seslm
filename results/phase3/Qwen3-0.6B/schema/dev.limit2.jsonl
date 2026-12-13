@@ -1,0 +1,2 @@
+{"task": "ontology_parent", "source_id": "https://bio.scai.fraunhofer.de/ontology/0000505", "target": {"parents": [{"parent_id": "", "parent_label": ""}]}, "model": "Qwen3-0.6B", "prompt": "schema"}
+{"task": "ontology_parent", "source_id": "https://bio.scai.fraunhofer.de/ontology/epilepsy#SCN8A-related_epilepsy_with_encephalopathy", "target": {"parents": [{"parent_id": "", "parent_label": ""}]}, "model": "Qwen3-0.6B", "prompt": "schema"}

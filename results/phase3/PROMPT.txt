@@ -1,0 +1,6 @@
+prompt: schema_vocab
+chosen_on: Qwen3-0.6B dev
+rule: mean of semiology set F1, swansea field F1, ontology parent set F1, ontology synonym set F1
+tie: schema_vocab
+schema_mean: 0.0033
+schema_vocab_mean: 0.0078

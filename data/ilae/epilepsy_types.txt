@@ -1,0 +1,106 @@
+ILAE epilepsy types
+Retrieved: 2026-12-12
+Visible text extracted from the ILAE Diagnostic Manual (epilepsydiagnosis.org).
+Scripts, styles, and navigation chrome were removed. Images and videos were not saved.
+Syndrome catalog pages were not downloaded. www.ilae.org classification pages returned HTTP 403 Cloudflare and were not bypassed.
+
+========================================================================
+Epilepsy Classification
+Source: https://www.epilepsydiagnosis.org/epilepsy/epilepsy-classification-groupoverview
+
+Epilepsy Classification
+Definition of epilepsy
+Epilepsy is a disease of the brain defined by any of the following conditions:
+At least two unprovoked (or reflex) seizures occurring more than 24 hours apart
+One unprovoked (or reflex) seizure and a probability of further seizures similar to the general recurrence risk (at least 60%) after two unprovoked seizures, occurring over the next 10 years
+Diagnosis of an epilepsy syndrome
+Epilepsy is considered to be resolved for individuals who had an age-dependent self-limited epilepsy syndrome but who are now past the applicable age, or for those who have remained seizure-free for the last 10 years, with no seizure medication for the last 5 years.
+Classification of epilepsy
+Epilepsy classification is undertaken after the criteria for diagnosing epilepsy are met (definition above). Classification is undertaken using a multi-level classification framework, involving classification at three levels - the seizure type, epilepsy type and epilepsy syndrome. Imaging, EEG and other investigations, where available, contribute to optimized classification at all three levels. Where possible, a diagnosis at all three levels should be established. The etiology of the epilepsy should be considered from the outset, and at each step along the diagnostic pathway. Knowing the etiology can inform optimized classification and has important treatment implications for the patient.
+Epilepsies are classified as:
+generalized epilepsy
+focal epilepsy
+combined generalized and focal epilepsy
+unknown epilepsy
+
+========================================================================
+Generalized Epilepsy
+Source: https://www.epilepsydiagnosis.org/epilepsy/generalized-epilepsy-groupoverview
+
+Epilepsy Classification
+›
+Generalized Epilepsy
+Patients with generalized epilepsy have
+generalized seizure types
+and may have typical interictal and/or ictal EEG findings that accompany generalized seizure types (for example generalized spike-wave).
+Genetic generalised epilepsy
+A genetic generalized epilepsy is a generalised epilepsy that is understood to have a genetic etiology. This does not always mean that the epilepsy is inherited or can be transmitted to offspring, as the genetic etiology may be a
+de novo
+pathogenic variant, or the genetic etiology may have
+complex/polygenic
+inheritance.
+Idiopathic generalised epilepsy
+The idiopathic generalized epilepsies are a subgroup of the genetic generalised epilepsies and compose four epilepsy syndromes
+childhood absence epilepsy
+,
+juvenile absence epilepsy
+,
+juvenile myoclonic epilepsy
+and
+epilepsy with generalized tonic-clonic seizures alone
+. These epilepsy syndromes have polygenic inheritance with or without environmental factors contributing to seizure susceptibility. Seizure types include one or a combination of
+absence seizures
+,
+myoclonic seizures
+and/or
+generalized tonic-clonic seizures
+.
+
+========================================================================
+Focal Epilepsy
+Source: https://www.epilepsydiagnosis.org/epilepsy/focal-epilepsy-groupoverview
+
+Epilepsy Classification
+›
+Focal Epilepsy
+Patients with focal epilepsy have
+focal seizure types
+, and may have typical interictal and/or ictal EEG findings that accompany focal seizure types (such as focal sharp waves or focal interictal slowing). Imaging showing a focal structural brain abnormality may be supportive, although patients with genetic etiologies and normal imaging can also have focal epilepsy. Focal epilepsies may be unifocal, multifocal or hemispheric.
+Self-limited focal epilepsy of childhood (SeLFE)
+This term applies to a group of focal epilepsy syndromes seen in childhood, previously referred to as 'idiopathic' in nature. The SelFE's of childhood compose:
+self-limited epilepsy with autonomic seizures
+,
+self-limited epilepsy with centrotemporal spikes
+,
+childhood occipital visual epilepsy
+and
+photosensitive occipital lobe epilepsy
+. The SeLFE's account for up to 25% of all childhood onset epilepsy. They share the following features:
+Age-dependent occurrence of focal seizures
+Normal brain imaging (no structural cause)
+Cognition and neurological exam are typically normal
+Remission occurs by puberty
+If treated, seizures respond to treatment
+Characteristic seizure and EEG features (syndrome-specific)
+
+========================================================================
+Generalized and Focal Epilepsy
+Source: https://www.epilepsydiagnosis.org/epilepsy/focal-generalized-epilepsy-groupoverview
+
+Epilepsy Classification
+›
+Generalized and Focal Epilepsy
+Patients may have both generalized and focal seizure types, with interictal and/or ictal EEG findings that accompany both seizure types. Patients with
+Dravet syndrome
+and
+Lennox-Gastaut syndrome
+may have combined focal and generalized epilepsy.
+
+========================================================================
+Unknown Epilepsy
+Source: https://www.epilepsydiagnosis.org/epilepsy/unknown-epilepsy-groupoverview
+
+Epilepsy Classification
+›
+Unknown Epilepsy
+The term 'unknown' is used to denote where it is understood that the patient has epilepsy, but it is not possible to denote whether it is focal, generalized, or combined focal and generalized. This may occur due to insufficient information to classify the epilepsy, for example if the EEG is normal/uninformative.
